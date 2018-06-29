@@ -1,4 +1,4 @@
-The backup configurations determines the behavior of DBBT backup.
+The backup configurations determines the behavior of DBBT backup module.
 
 First configure $gBackupType, backup type, it allow `logical` and `physical`.
 ## If $gBackupType = 'logical'
