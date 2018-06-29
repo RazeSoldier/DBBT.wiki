@@ -12,3 +12,4 @@ If $gStorageType set to 'remote', please configure:
 ```php
 $gRemoteType = ''; // Remote type (Allow value: 'qcloud')
 ```
+If you set `$gRemoteType` to `qcloud`, see also [it](https://github.com/RazeSoldier/DBBT/wiki/Configurations%5CStorage-config%5CQCloud-COS).
