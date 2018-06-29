@@ -1,14 +1,8 @@
 Please put configuration variables in config.php.
 
-DBBT needs the following configuration variables to work:
-### $gDBType
-Software for databases that need to be backed up.  
-Allow value: "mysql"
+In general, the configuration variables is divided into 3 categories.
+* Backup configs
+* Storage configs
+* Other configs
 
-### $gBackupType
-Backup method  
-Allow value: "logical" or "physical"
-
-### $gStorageType
-Storage method   
-Allow value: "local" or "remote"
+In these sub-pages, you can know which configuration is necessary.
