@@ -1,6 +1,6 @@
 The backup configurations determines the behavior of DBBT backup module.
 
-First configure $gBackupType, backup type, it allow `logical` and `physical`.
+First configure `$gBackupType`, backup type, it allow `logical` and `physical`.
 ## If $gBackupType = 'logical'
 If $gBackupType set to 'logical', please configure:
 ```php
