@@ -1,0 +1,1 @@
+[How to configure](https://github.com/RazeSoldier/DBBT/wiki/Configurations)
